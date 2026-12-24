@@ -7,8 +7,7 @@
 > work through content (video, reading, SCORM), sit assessments, and earn certificates.
 >
 > All content here uses **generic/sample data only**. No client names, company names, or
-> confidential/production information appear anywhere. Dates and timelines are placeholders —
-> update `[Timeline]` before publishing.
+> confidential/production information appear anywhere.
 >
 > 📍 **New here?** [`docs/README.md`](./docs/README.md) is a documentation map — it answers what
 > this is, how it works, who's involved, and what it depends on, with a suggested reading order
@@ -71,8 +70,6 @@ content-consumption tracking, assessment grading, and certification integrity.
 - Focused test design on progress and completion integrity, the highest-severity risk category for
   a platform whose end product is a credential
 - Logged, triaged, and tracked defects through their full lifecycle
-
-**Timeline:** `[Add Duration]`
 
 ---
 
